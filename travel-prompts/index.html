@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The travel prompt pack | ash</title>
+<meta name="description" content="10 free prompts to plan a trip with AI, from your saved places to splitting the bill.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <p class="social"><a href="../">&larr; all free things</a></p>
+  <h1>The travel prompt pack</h1>
+  <p class="lede">Prompts for planning a trip with AI, starting from your saved reels. Swap the [brackets] for your trip.
+  Every prompt ends with some version of "mark what you couldn't check": AI does the work, you do the checking.</p>
+  <h2>1. Pick the route</h2>
+  <p class="when">When you have a pile of saved places and no plan yet.</p>
+  <div class="prompt"><pre>Here are my saved places. We&#x27;re [number] people in [country] from [dates], flying in to [airport].
+Give me two route options. For each: the towns, the nights in each, total driving hours,
+and which of my saves it covers and which it drops.
+Tell me which option you&#x27;d pick for people who like slow mornings and hate long drives.
+Mark anything you couldn&#x27;t check.</pre><button type="button">Copy</button></div>
+  <h2>2. The itinerary, at your pace</h2>
+  <p class="when">Once the route is picked.</p>
+  <div class="prompt"><pre>Plan our days from my saves. Max [2] things a day. Put the long drives on the same day as a lazy stop.
+For each day: what, where, roughly when, and the latest time we should leave.
+Mark anything you couldn&#x27;t check (opening hours, prices, if it needs booking).</pre><button type="button">Copy</button></div>
+  <h2>3. The holiday check</h2>
+  <p class="when">If your trip crosses a public holiday.</p>
+  <div class="prompt"><pre>We&#x27;re there on [holiday dates]. Which stops on this plan might be closed or busier on those days?
+Mark which of these you actually checked and which you&#x27;re guessing.</pre><button type="button">Copy</button></div>
+  <h2>4. Plan B for rain</h2>
+  <p class="when">Before you go.</p>
+  <div class="prompt"><pre>For each day of this plan, give me one indoor or rain-proof swap close to where we&#x27;ll be.</pre><button type="button">Copy</button></div>
+  <h2>5. The evening re-plan</h2>
+  <p class="when">On the trip, each night.</p>
+  <div class="prompt"><pre>Here&#x27;s what we did today and how we feel: [a line or two]. Here&#x27;s tomorrow&#x27;s plan.
+Change it so it fits how we feel. Keep anything we already booked.</pre><button type="button">Copy</button></div>
+  <h2>6. The menu check</h2>
+  <p class="when">At the table. Attach a photo of the menu.</p>
+  <div class="prompt"><pre>Which of these are vegetarian? Flag anything that might be cooked with meat or meat stock,
+and say what to ask the waiter, in [language], with how to say it.</pre><button type="button">Copy</button></div>
+  <h2>7. The words you&#x27;ll need</h2>
+  <p class="when">Before you land.</p>
+  <div class="prompt"><pre>Give me 10 [language] phrases for this plan (ordering veg food, directions, asking a guide to repeat).
+Add how to say them. Mark any that might sound different in [country] than elsewhere.</pre><button type="button">Copy</button></div>
+  <h2>8. Packing</h2>
+  <p class="when">A few days before.</p>
+  <div class="prompt"><pre>Pack for [number] people, [country], [dates], doing [activities]. Check the usual weather for those places
+that week. Carry-on only? [yes/no]. Give me a checklist, and mark what&#x27;s easy to buy there.</pre><button type="button">Copy</button></div>
+  <h2>9. The split</h2>
+  <p class="when">After the trip, if you split costs. Attach photos of the receipts.</p>
+  <div class="prompt"><pre>Make a table: date, what, amount, currency, who paid. Then tell me who owes whom.
+Flag any receipt you couldn&#x27;t read.</pre><button type="button">Copy</button></div>
+  <h2>10. Your own guide</h2>
+  <p class="when">After the trip.</p>
+  <div class="prompt"><pre>Here&#x27;s our plan, and my notes on each stop (hit or miss, and why). Turn this into a one-page guide for
+someone going next time: what to keep, what to skip, and the prompts that worked.</pre><button type="button">Copy</button></div>
+  <footer>Works in ChatGPT, Claude or Gemini. Free to use and share. Stay in the loop.</footer>
+</main>
+<script>
+document.querySelectorAll('.prompt button').forEach(function(b){
+  b.addEventListener('click',function(){
+    navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){
+      b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500);
+    });
+  });
+});
+</script>
+</body>
+</html>

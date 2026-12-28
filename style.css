@@ -1,0 +1,22 @@
+:root{--paper:#f4efe4;--ink:#1d1b17;--amber:#d98a1c;--soft:#6b655a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 ui-sans-serif,-apple-system,"Helvetica Neue",Arial,sans-serif}
+main{max-width:560px;margin:0 auto;padding:40px 20px 60px}
+h1{font-size:28px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:32px 0 8px}
+p.lede{color:var(--soft);margin:0 0 28px}
+a.card{display:block;text-decoration:none;color:var(--ink);background:#fffaf0;border:2px solid var(--ink);
+  border-radius:6px;padding:14px 16px;margin:0 0 12px;box-shadow:4px 4px 0 var(--amber)}
+a.card:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--amber)}
+a.card b{display:block;font-size:17px}
+a.card span{color:var(--soft);font-size:14px}
+.tag{display:inline-block;background:var(--amber);color:var(--ink);font:600 12px ui-monospace,Menlo,monospace;
+  letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;margin-bottom:8px}
+.social{margin-top:28px;font:14px ui-monospace,Menlo,monospace}
+.social a{color:var(--ink);margin-right:14px}
+.prompt{position:relative;background:#fffaf0;border:1.5px solid var(--ink);border-radius:6px;margin:8px 0 6px}
+.prompt pre{margin:0;padding:14px 16px 40px;white-space:pre-wrap;font:14px/1.5 ui-monospace,Menlo,monospace}
+.prompt button{position:absolute;right:10px;bottom:8px;font:600 12px ui-monospace,Menlo,monospace;
+  background:var(--amber);border:1.5px solid var(--ink);border-radius:4px;padding:4px 10px;cursor:pointer}
+.when{color:var(--soft);font-size:14px;margin:0}
+footer{margin-top:36px;color:var(--soft);font-size:13px}
